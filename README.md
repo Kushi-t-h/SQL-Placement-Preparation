@@ -31,3 +31,16 @@ Solutions to selected LeetCode SQL problems:
 
 - MySQL 8.0
 - SQL
+
+## Repository Structure
+
+- `SQL_Solutions.sql` – Basic and intermediate SQL problems.
+- `Advanced_SQL.sql` – Advanced SQL queries, CTEs and window functions.
+- `SQL_Concepts.md` – Important SQL concepts for technical interviews.
+
+## Practice Platform
+LeetCode SQL problems:
+https://leetcode.com/studyplan/top-sql-50/
+
+## Database
+MySQL 8.0
