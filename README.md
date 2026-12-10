@@ -40,7 +40,7 @@ Solutions to selected LeetCode SQL problems:
 
 ## Practice Platform
 LeetCode SQL problems:
-https://leetcode.com/studyplan/top-sql-50/
+https://leetcode.com/u/Kushi_T_H/
 
 ## Database
 MySQL 8.0
